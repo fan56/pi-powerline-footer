@@ -4,3 +4,6 @@ dist/
 *.d.ts
 *.js.map
 .DS_Store
+
+# local verification/proof artifacts — never commit, never upload
+.proof/
