@@ -2,9 +2,13 @@
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-27
+
 ### Changed
 
 - Switch license from MIT to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
+- Raise pi host devDependencies (@earendil-works/pi-coding-agent, @earendil-works/pi-tui) to ^1.12.0 and refresh package-lock.json to pi 1.12.0 so CI verifies against the latest host
+- Verified compatible with pi 1.12.0 (typecheck, smoke, and extension load)
 
 ## [1.2.0] - 2026-08-02
 
